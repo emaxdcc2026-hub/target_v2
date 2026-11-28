@@ -1,0 +1,57 @@
+{
+  "name": "Samsung Daily Sales Tally & Incentive Tracker",
+  "short_name": "Samsung Tally",
+  "description": "Mobile-first Samsung daily sales tally, group target pacing, 31-day MTD tracking, and tiered percentage incentive tracker.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "categories": [
+    "business",
+    "productivity",
+    "finance"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-450x68.png",
+      "sizes": "450x68",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshot-mobile.png",
+      "sizes": "814x697",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Samsung Daily Sales Tally Dashboard"
+    }
+  ]
+}
