@@ -1,6 +1,6 @@
 {
   "name": "Samsung Daily Sales Tally & Incentive Tracker",
-  "short_name": "Samsung Tally",
+  "short_name": "Samsung Tally Tracker",
   "description": "Mobile-first Samsung daily sales tally, group target pacing, 31-day MTD tracking, and tiered percentage incentive tracker.",
   "id": "./index.html",
   "start_url": "./index.html",
